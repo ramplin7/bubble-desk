@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bubble Desk — Your desktop, in bubbles</title>
+<meta name="description" content="Bubble Desk organises your Windows 11 desktop into groups and folders, like your phone, with glass widgets. Native and lightweight.">
+<meta property="og:title" content="Bubble Desk — Your desktop, in bubbles">
+<meta property="og:description" content="Groups, folders and widgets for Windows 11. Built natively in Rust, under 1% CPU.">
+<meta name="theme-color" content="#0B0610">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=22">
+</head>
+<body>
+<div class="aura" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<!-- Logo v2 (brand manual geometry: 25-module grid, leaf 12 m, bubble 6 m, gap 1 m) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="bd-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B056E0"/><stop offset="1" stop-color="#6A2A9A"/></linearGradient>
+    <symbol id="iso" viewBox="0 0 150 150">
+      <rect width="150" height="150" rx="36" fill="#7E3B93"/>
+      <path fill="#fff" d="M36 42 L48 42 C81.137 42 108 68.863 108 102 L108 114 L66 114 C49.431 114 36 100.569 36 84 Z"/>
+      <path fill="#fff" d="M78.823 43.624 C80.571 39.161 84.917 36 90 36 L102 36 C108.627 36 114 41.373 114 48 L114 60 C114 65.083 110.839 69.429 106.376 71.177 C100.174 59.456 90.544 49.826 78.823 43.624 Z"/>
+    </symbol>
+    <symbol id="sym" viewBox="36 36 78 78">
+      <path fill="url(#bd-grad)" d="M36 42 L48 42 C81.137 42 108 68.863 108 102 L108 114 L66 114 C49.431 114 36 100.569 36 84 Z"/>
+      <path fill="#C9A2F0" d="M78.823 43.624 C80.571 39.161 84.917 36 90 36 L102 36 C108.627 36 114 41.373 114 48 L114 60 C114 65.083 110.839 69.429 106.376 71.177 C100.174 59.456 90.544 49.826 78.823 43.624 Z"/>
+    </symbol>
+    <symbol id="sym-l" viewBox="36 36 78 78">
+      <path fill="currentColor" d="M36 42 L48 42 C81.137 42 108 68.863 108 102 L108 114 L66 114 C49.431 114 36 100.569 36 84 Z"/>
+      <path fill="currentColor" d="M78.823 43.624 C80.571 39.161 84.917 36 90 36 L102 36 C108.627 36 114 41.373 114 48 L114 60 C114 65.083 110.839 69.429 106.376 71.177 C100.174 59.456 90.544 49.826 78.823 43.624 Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="row nav-in">
+    <a class="brand" href="#top" aria-label="Bubble Desk, back to top"><svg width="24" height="24"><use href="#iso"/></svg><span>Bubble Desk</span></a>
+    <span class="mono dim hide-s">For Windows 11</span>
+    <nav class="links mono" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#performance">Performance</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-end">
+      <a class="btn" href="https://github.com/ramplin7/bubble-desk/releases/latest/download/BubbleDesk.exe" data-dl>Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1 class="mega reveal" aria-label="Bubble Desk">Bubble<span class="sym-in leaf3d" aria-hidden="true"><i class="l3d-glow"></i><div class="l3d"><svg style="--k:14"><use href="#sym-l"/></svg><svg style="--k:13"><use href="#sym-l"/></svg><svg style="--k:12"><use href="#sym-l"/></svg><svg style="--k:11"><use href="#sym-l"/></svg><svg style="--k:10"><use href="#sym-l"/></svg><svg style="--k:9"><use href="#sym-l"/></svg><svg style="--k:8"><use href="#sym-l"/></svg><svg style="--k:7"><use href="#sym-l"/></svg><svg style="--k:6"><use href="#sym-l"/></svg><svg style="--k:5"><use href="#sym-l"/></svg><svg style="--k:4"><use href="#sym-l"/></svg><svg style="--k:3"><use href="#sym-l"/></svg><svg style="--k:2"><use href="#sym-l"/></svg><svg style="--k:1"><use href="#sym-l"/></svg><svg class="front"><use href="#sym"/></svg></div></span><br>Desk</h1>
+    <div class="row hero-foot">
+      <p class="lead reveal">Your desktop, in bubbles. <span class="dim">Bubble Desk organises the Windows desktop into groups and folders, just like your phone, with glass widgets and fluid motion.</span></p>
+      <div class="cta reveal">
+        <a class="btn big" href="https://github.com/ramplin7/bubble-desk/releases/latest/download/BubbleDesk.exe" data-dl>
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 2.3 6.6 1.5v5.4H1zm0 11.4 5.6.8V9.1H1zm6.3.9L15 15.7V9.1H7.3zm0-12.2V6.9H15V.3z"/></svg>
+          <span>Download for Windows</span>
+        </a>
+        <a class="link mono" href="#features">See how it works ↓</a>
+        <span class="mono dim ver" id="ver">Windows 11 · 64-bit</span>
+      </div>
+    </div>
+    <figure class="shot-hero reveal">
+      <div class="desk" aria-hidden="true"><div class="u">
+        <svg class="wall-sym"><use href="#sym"/></svg>
+        <div class="g group" style="left:4em;top:5em"><b>Projects</b><div class="tiles c5"><i class="t-l"></i><i class="t-w"><em>12</em></i><i class="t-n"></i><i class="t-v"></i><i class="t-w"></i><i class="t-w"></i><i class="t-l"><em>3</em></i><i class="t-n"></i><i class="t-w"></i><i class="t-l"></i></div></div>
+        <div class="g group" style="left:4em;top:24em"><b>Design</b><div class="tiles c3"><i class="t-v"></i><i class="t-l"></i><i class="t-w"></i><i class="t-n"></i><i class="t-w"></i><i class="t-l"></i></div></div>
+        <div class="ico" style="left:28em;top:25em"><div class="g fi"><i></i><i class="a"></i><i class="b"></i><i class="a"></i><i class="b"></i><i></i><i class="b"></i><i></i><i class="a"></i></div><span>Games</span></div>
+        <div class="ico" style="left:28em;top:36em"><div class="g fi"><i class="b"></i><i></i><i class="a"></i><i></i><i class="a"></i><i class="b"></i><i class="a"></i><i class="b"></i><i></i></div><span>Photos</span></div>
+        <div class="pos" style="left:42em;top:5em"><div class="g wg clock"><b id="mockTime">17:59</b><small id="mockDate">Monday, 14 December</small></div></div>
+        <div class="pos" style="left:66.5em;top:5em"><div class="g wg weather"><span class="sun"></span><div><b>11°</b><small>Partly cloudy</small></div></div></div>
+        <div class="pos" style="left:42em;top:19em"><div class="g wg sys"><small>Memory</small><span class="meter"><i style="width:58%"></i></span><small>CPU</small><span class="meter"><i style="width:6%"></i></span></div></div>
+        <div class="pos" style="left:66.5em;top:19em"><div class="g wg music"><span class="art-c"></span><div><b>Lo-fi beats</b><small>Bubble Radio</small></div></div></div>
+        <div class="g bar"><svg><use href="#iso"/></svg><i></i><i></i><i></i><i></i><i></i></div>
+      </div></div>
+      <figcaption class="mono">Fig. 01 — Groups, folders and widgets on your own wallpaper</figcaption>
+    </figure>
+  </section>
+
+  <!-- Ticker -->
+  <div class="ticker" aria-hidden="true">
+    <div class="track">
+      <span>Groups</span><svg><use href="#sym-l"/></svg><span>Folders</span><svg><use href="#sym-l"/></svg><span>Widgets</span><svg><use href="#sym-l"/></svg><span>Convert wheel</span><svg><use href="#sym-l"/></svg><span>Under 1% CPU</span><svg><use href="#sym-l"/></svg>
+      <span>Groups</span><svg><use href="#sym-l"/></svg><span>Folders</span><svg><use href="#sym-l"/></svg><span>Widgets</span><svg><use href="#sym-l"/></svg><span>Convert wheel</span><svg><use href="#sym-l"/></svg><span>Under 1% CPU</span><svg><use href="#sym-l"/></svg>
+    </div>
+  </div>
+
+  <!-- Statement that lights up as you read -->
+  <section class="statement row">
+    <p class="mono dim tag">The idea</p>
+    <p id="statement">Icons everywhere? Bubble Desk gathers them into bubbles, gives you folders like the ones on your phone and widgets you'll actually use, then stays out of the way while you work.</p>
+  </section>
+
+  <!-- Features: numbered index -->
+  <section id="features" class="index">
+    <div class="row head">
+      <p class="mono dim tag">Features</p>
+      <h2 class="h2">Everything<br><span class="dim2">in its bubble.</span></h2>
+    </div>
+    <div class="row fgrid">
+      <article class="fc wide reveal">
+        <figure class="mock"><div class="u m-groups"><div class="g group"><b>Projects</b><div class="tiles c5"><i class="t-l"></i><i class="t-w"><em>12</em></i><i class="t-n"></i><i class="t-v"></i><i class="t-w"></i><i class="t-w"></i><i class="t-l"><em>3</em></i><i class="t-n"></i><i class="t-w"></i><i class="slot"></i></div></div><div class="drag"><i class="t-l"></i><svg class="cur" viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.6L10 19z" fill="#fff" stroke="#160A20" stroke-width="1.4" stroke-linejoin="round"/></svg></div></div></figure>
+        <div class="fc-txt"><span class="num">01</span><h3>Groups</h3><p>Titled glass panels for your icons. Drag files in, reorder them and resize the group. Nothing ever overlaps: every icon snaps to the nearest free spot, and the layout saves itself.</p></div>
+      </article>
+      <article class="fc  reveal">
+        <figure class="mock"><div class="u m-folder"><div class="ico"><div class="g fi"><i></i><i class="a"></i><i class="b"></i><i class="a"></i><i class="b"></i><i></i><i class="b"></i><i></i><i class="a"></i></div><span>Games</span></div><span class="arr">→</span><div class="g group open"><b>Games</b><div class="tiles c3"><i class="t-v"></i><i class="t-l"></i><i class="t-w"></i><i class="t-l"></i><i class="t-v"></i><i class="t-n"></i><i class="t-w"></i><i class="t-l"></i><i class="t-v"></i></div></div></div></figure>
+        <div class="fc-txt"><span class="num">02</span><h3>Folders</h3><p>Drop one icon onto another to create a folder, exactly like on your phone. A single click opens it with a soft spring. Changed your mind? Ctrl+Z.</p></div>
+      </article>
+      <article class="fc  reveal">
+        <figure class="mock"><div class="u m-widgets"><div class="g wg clock"><b>17:59</b><small>Monday, 14 December</small></div><div class="g wg weather"><span class="sun"></span><div><b>11°</b><small>Partly cloudy</small></div></div><div class="g wg sys"><small>Memory</small><span class="meter"><i style="width:58%"></i></span><small>CPU</small><span class="meter"><i style="width:6%"></i></span></div><div class="g wg music"><span class="art-c"></span><div><b>Lo-fi beats</b><small>Bubble Radio</small></div></div></div></figure>
+        <div class="fc-txt"><span class="num">03</span><h3>Widgets</h3><p>21 widget styles that snap to the grid: clock, calendar, weather, system, music, notes, tasks, pomodoro, photos, clipboard and more.</p></div>
+      </article>
+      <article class="fc wide reveal">
+        <figure class="mock"><div class="u m-wheel"><div class="wheel"><span style="--a:0" class="on">PDF</span><span style="--a:1">PNG</span><span style="--a:2">JPG</span><span style="--a:3">WEBP</span><span style="--a:4">ZIP</span><span style="--a:5">ICO</span><div class="file"><i></i><small>photo.heic</small></div></div></div></figure>
+        <div class="fc-txt"><span class="num">04</span><h3>Convert wheel</h3><p>Hold the left button on any file and click the right one. Convert to PDF, PNG or JPG, compress images or zip it up, all locally, right next to the original.</p></div>
+      </article>
+      <article class="fc full reveal">
+        <figure class="mock"><div class="u m-toast"><div class="upd"><div class="toast"><svg width="40" height="40"><use href="#iso"/></svg><div><b>Bubble Desk updated</b><small>New version installed · your layout is unchanged</small></div></div><div class="steps"><span class="ok">Downloaded</span><span class="ok">Checksum verified</span><span class="ok">Installed</span></div></div></div></figure>
+        <div class="fc-txt"><span class="num">05</span><h3>Always up to date</h3><p>When a new version ships, Bubble Desk downloads it, verifies its checksum and installs it in seconds. Your layout and settings stay exactly as they were.</p></div>
+      </article>
+    </div>
+    <div class="row also reveal">
+      <span class="num">+</span>
+      <ul class="mono">
+        <li>Your wallpaper and icons</li>
+        <li>Multi-monitor</li>
+        <li>Ctrl+C / X / V · F2 · Delete</li>
+        <li>Windows context menu</li>
+        <li>Edit mode with grid</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Performance -->
+  <section id="performance" class="perf">
+    <p class="row mono dim tag">Performance</p>
+    <div class="row facts">
+      <div class="reveal"><strong>&lt;1%</strong><span class="mono">of a single CPU core at idle, with every widget running</span></div>
+      <div class="reveal"><strong>0%</strong><span class="mono">CPU while windows cover the desktop. It draws nothing</span></div>
+      <div class="reveal"><strong>0.3s</strong><span class="mono">to appear once Windows launches it</span></div>
+    </div>
+    <p class="row mono dim native">Built natively in Rust. No embedded browser, no Electron.</p>
+  </section>
+
+  <!-- Download -->
+  <section id="download" class="download">
+    <a class="mega-link reveal" href="https://github.com/ramplin7/bubble-desk/releases/latest/download/BubbleDesk.exe" data-dl>
+      <span>Download</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v15m0 0-6-6m6 6 6-6M4 21h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <div class="row dl-meta mono">
+      <span>Built in Rust</span>
+      <span>Windows 11 · 64-bit</span>
+      <span>No admin rights needed</span>
+      <span>Uninstall anytime from Settings</span>
+    </div>
+    <p class="row fine mono dim">Bubble Desk is not code-signed yet, so Windows SmartScreen may show a warning on first launch. Choose “More info”, then “Run anyway”.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq">
+    <div class="row head">
+      <p class="mono dim tag">FAQ</p>
+      <h2 class="h2">Questions,<br><span class="dim2">answered.</span></h2>
+    </div>
+    <details class="row reveal">
+      <summary><span class="num">01</span><span>Does it move or change my files?</span></summary>
+      <p>No. Your files stay in your Desktop folder; Bubble Desk only changes how they're displayed. Quit the app and your usual Windows desktop is right there.</p>
+    </details>
+    <details class="row reveal">
+      <summary><span class="num">02</span><span>How do updates work?</span></summary>
+      <p>Once a day, Bubble Desk checks a small file on this website. If a new version is available, it downloads it, verifies its SHA-256 hash and installs it automatically. You can turn this off, or check manually from the tray icon under Settings › Check for updates.</p>
+    </details>
+    <details class="row reveal">
+      <summary><span class="num">03</span><span>Does it collect any data?</span></summary>
+      <p>No. Nothing about you or your files leaves your PC. The only network requests are the weather (if you add that widget), your calendars (if you connect them) and the daily update check.</p>
+    </details>
+    <details class="row reveal">
+      <summary><span class="num">04</span><span>How do I uninstall it?</span></summary>
+      <p>Like any other app: Settings › Apps › Installed apps. Your desktop goes straight back to normal.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="row foot-in mono">
+    <a class="brand" href="#top" aria-label="Bubble Desk, back to top"><svg width="22" height="22"><use href="#iso"/></svg><span>Bubble Desk</span></a>
+    <span class="dim">© 2026 Bubble Desk · Made for Windows 11</span>
+    <span class="foot-links"><a class="dim" href="https://github.com/ramplin7/bubble-desk/releases">Release notes</a><a class="dim" href="#top">Back to top ↑</a></span>
+  </div>
+  <div class="ascii" aria-hidden="true"><pre class="a-leaf"></pre><pre class="a-bub"></pre></div>
+</footer>
+
+<script src="app.js?v=22" defer></script>
+</body>
+</html>

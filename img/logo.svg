@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150" height="150" viewBox="0 0 150 150">
+  <title>isotipo-color</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M36 0 L114 0 C133.882 0 150 16.118 150 36 L150 114 C150 133.882 133.882 150 114 150 L36 150 C16.118 150 0 133.882 0 114 L0 36 C0 16.118 16.118 0 36 0 Z" fill="#7e3b93"/>
+    <path d="M36 42 L48 42 C81.137 42 108 68.863 108 102 L108 114 L66 114 C49.431 114 36 100.569 36 84 Z" fill="#ffffff"/>
+    <path d="M78.823 43.624 C80.571 39.161 84.917 36 90 36 L102 36 C108.627 36 114 41.373 114 48 L114 60 C114 65.083 110.839 69.429 106.376 71.177 C100.174 59.456 90.544 49.826 78.823 43.624 Z" fill="#ffffff"/>
+  </g>
+</svg>
